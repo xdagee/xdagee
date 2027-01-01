@@ -1,3 +1,11 @@
+<a href="https://xdagee.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+    <img alt="Prince Boateng Asare — AI Technical Fellow, CEO of STEMAIDE Africa, 3x Founder. 7+ years ICT and UX, 500+ youth trained, AAA+ accessibility craft." src="./assets/banner-dark.png" width="100%">
+  </picture>
+</a>
+
 # Prince Boateng Asare.
 
 **AI Technical Fellow · CEO, STEMAIDE Africa · 3x Founder**  
