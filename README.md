@@ -1,101 +1,93 @@
-👋 Hi, I'm Prince Boateng Asare
-AI Product Engineer | UX Specialist | Software Engineer
-Building thoughtful digital products at the intersection of design, engineering, and artificial intelligence.
+# Prince Boateng Asare.
 
-I am a technology entrepreneur, product designer, and software engineer passionate about building human-centered technology that solves meaningful problems.
-
-My work combines product thinking, user experience, software engineering, and emerging technologies to create accessible and impactful digital experiences, particularly for emerging markets and the next billion users.
+**AI Technical Fellow · CEO, STEMAIDE Africa · 3x Founder**  
+Organizing chaos into logic. Designing and shipping AI-enabled platforms, accessible marketplaces, and STEM programs across Africa.
 
 <p align="left">
-<a href="https://xdagee.github.io/">🌐 Portfolio</a> ·
-<a href="https://www.linkedin.com/in/prince-boateng-asare">LinkedIn</a> ·
-<a href="https://x.com/iamprinceba">𝕏 X</a> ·
-<a href="https://github.com/xdagee">GitHub</a>
+  <a href="https://xdagee.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-xdagee.github.io-BB1422?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/prince-boateng-asare">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/iamprinceba">
+    <img src="https://img.shields.io/badge/X-@iamprinceba-0C0A07?style=flat-square&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="mailto:maprincegee@gmail.com">
+    <img src="https://img.shields.io/badge/Email-maprincegee%40gmail.com-005C98?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://xdagee.github.io/resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-PDF-1F1C18?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" />
+  </a>
 </p>
 
-🚀 About Me
-🤖 AI Technical Fellow and technology entrepreneur.
-🏢 CEO of STEMAIDE Africa.
-🎨 UX specialist with a software engineering background.
-💡 Interested in AI-powered products, digital transformation, and human-centered design.
-🌍 Passionate about making technology accessible, useful, and impactful.
+---
 
-I believe great technology should not only work well; it should make people's lives better.
+## About
 
-🧠 What I Do
-Discipline	Focus
-🤖 AI & Product Engineering	AI-powered applications, intelligent workflows, and agentic systems
-🎨 UX & Product Design	User research, interaction design, design systems, and accessibility
-💻 Software Engineering	Web applications, mobile development, and scalable architecture
-🚀 Product Innovation	Product strategy, experimentation, prototyping, and entrepreneurship
-🌍 Technology & Education	STEM education, digital inclusion, and emerging-market innovation
-🛠️ Technologies & Tools
+I build digital products at the intersection of UX research, software engineering, and artificial intelligence—turning ambiguous mandates into accessible, maintainable systems for emerging markets and the next billion users.
 
-Languages
+- **7+ years** in ICT, UI/UX research & design, software engineering, and capacity development.
+- **500+ youth trained** in digital skills, UX/UI, and Flutter mobile development.
+- **Donor-funded initiatives:** World Bank, UNESCO, UNDP, Brave, Girl Up, and Vodafone Ghana Foundation.
+- **Leadership:** Co-Founder & CEO of STEMAIDE Africa · Vice President, IoT Network Hub.
 
-!TypeScript !JavaScript !Python !Dart
+---
 
-Frameworks & Development
+## What I Do
 
-!React !Next.js !Flutter !Tailwind CSS !Node.js
+| Discipline | Focus |
+| --- | --- |
+| **AI & Product Engineering** | AI-powered applications, intelligent workflows, agentic systems, context engineering |
+| **UX & Product Design** | User research, interaction design, design systems, WCAG AA/AAA accessibility |
+| **Software Engineering** | Web applications, Flutter mobile development, scalable front-end architecture |
+| **Technology & Education** | STEM curriculum, equitable makerspaces, digital inclusion across Africa |
 
-Design & Product
+---
 
-Figma UX Research Design Systems Prototyping Accessibility
+## Featured Work
 
-Emerging Technologies
+| Project | Summary | Link |
+| --- | --- | --- |
+| **Personal Portfolio** | Swiss-minimal dual-mode portfolio (Executive Strategy / Technical Precision) with OKLCH theming and full SEO | [Live Site](https://xdagee.github.io/) · [Source](https://github.com/xdagee/cdra-portfolio) |
+| **rawsrc** | Commodities marketplace achieving 100% POST CTA conversion, 80% user agreeability, and WebAIM AAA+ contrast | [Case Study](https://xdagee.github.io/projects/rawsrc-commodities-marketplace) |
+| **payall** | Unified local payment app designed around Efficiency, Convenience, and Less Hustle (Flutter target) | [Case Study](https://xdagee.github.io/projects/payall-payment-app) |
+| **WENOTEK** | Enterprise software delivery, technical writing, and Flutter mentorship training 300 youth | [Case Study](https://xdagee.github.io/projects/wenotek-training-platform) |
+| **Identity Design Lab** | Three programmed SVG monogram systems aligned to the Creative Directing Reformer profile | [Showcase](https://xdagee.github.io/design-lab) |
+| **Msingi** | Context engineering infrastructure for AI agents | [Repository](https://github.com/xdagee/msingi) |
+| **BioVault** | Secure user registration and management application built with Python and NiceGUI | [Repository](https://github.com/xdagee/BioVault) |
 
-Artificial Intelligence AI Agents Context Engineering IoT STEM Technology
+**Featured Essay:** [Architecture of a Dual Personality](https://xdagee.github.io/insights/architecture-of-dual-personality) — how one state pivot lets a portfolio speak both Executive ROI and Technical code.
 
-⭐ Featured Projects
-Portfolio & Product Engineering
+---
 
-Personal Portfolio
+## Technologies & Tools
 
-My personal portfolio showcasing product thinking, UX engineering, design systems, and software development through an interactive dual-personality experience.
+**Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-0C0A07?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0C0A07?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-0C0A07?style=flat-square&logo=python&logoColor=3776AB)
+![Dart](https://img.shields.io/badge/Dart-0C0A07?style=flat-square&logo=dart&logoColor=0175C2)
 
-Portfolio Source Code
+**Frameworks & Platforms**  
+![React](https://img.shields.io/badge/React-0C0A07?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0C0A07?style=flat-square&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-0C0A07?style=flat-square&logo=flutter&logoColor=02569B)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0C0A07?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Node.js](https://img.shields.io/badge/Node.js-0C0A07?style=flat-square&logo=nodedotjs&logoColor=339933)
 
-Built with Next.js, TypeScript, and Tailwind CSS. Features an editorial Swiss-minimal design system, interactive components, and responsive experiences.
+**Design & Emerging Tech:** Figma · UX Research · Design Systems · Accessibility (WCAG AA/AAA) · AI Agents · Context Engineering · IoT · STEM Hardware
 
-Selected Projects
-Project	Description
-Msingi	Context engineering infrastructure for AI agents
-BioVault	Digital product engineering
-WENOTEK	Training platform and technology development
-rawsrc	Commodities marketplace product and UX design
-payall	Mobile payment experience and product design
+---
 
-Explore more: github.com/xdagee
+## Engineering Philosophy
 
-💡 My Engineering Philosophy
-People first: Technology should solve real human problems.
-Clarity over complexity: Good design makes sophisticated systems easier to understand.
-Accessibility by default: Build inclusive experiences from the beginning.
-Engineering with purpose: Choose practical solutions that are maintainable and scalable.
-Continuous experimentation: Learn, prototype, test, improve, and ship.
-🌍 Beyond the Code
+- **People first:** Technology should solve real human problems.
+- **Clarity over complexity:** Good design makes sophisticated systems easy to understand.
+- **Accessibility by default:** Inclusive contrast, keyboard support, and semantics from day one.
+- **Engineering with purpose:** Practical, maintainable architectures over clever bloat.
+- **Continuous experimentation:** Research, prototype, test, measure, ship.
 
-Through my work in technology and education, I am particularly interested in expanding access to digital skills, STEM education, and emerging technologies across Africa.
+---
 
-I enjoy exploring how thoughtful design and engineering can create opportunities for individuals, businesses, and communities.
-
-🤝 Let's Connect
-
-I'm always interested in meaningful collaborations, innovative ideas, and opportunities to build impactful products.
-
-<p align="left">
-<a href="https://xdagee.github.io/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-BB1422?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/prince-boateng-asare">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/xdagee">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-</p>
-
-Building thoughtful technology for the next billion users.
-
-Prince Boateng Asare · Accra, Ghana
+**Prince Boateng Asare** · Accra, Ghana · [xdagee.github.io](https://xdagee.github.io/)
